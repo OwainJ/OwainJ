@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 - Mastodon: [@ojodev@umbracocommunity.social](https://umbracocommunity.social/@ojodev)
 - Bluesky: [@owainjones.dev](https://bsky.app/profile/owainjones.dev)
 - Twitter: [@The_DarkGhost](https://twitter.com/The_DarkGhost)
-- LinkedIn: [linkedin.com/in/owain-jones-08414b108](https://www.linkedin.com/in/owain-jones-08414b108/)
+- LinkedIn: [linkedin.com/in/owain-jones-dev](https://www.linkedin.com/in/owain-jones-dev/)
 
 ## 📜 Certifications
 <p>
