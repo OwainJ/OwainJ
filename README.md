@@ -34,17 +34,18 @@ Here are some ideas to get you started:
 
 ## 📜 Certifications
 <p>
-  <img src="https://github.com/user-attachments/assets/240a749f-2e90-4a49-a142-8de610c31029" height="100" hspace="10" alt="Umbraco Certified Master" /> 
-  <img src="https://github.com/user-attachments/assets/4d387779-032e-4ad3-b442-9137529aa77e" height="100" hspace="10" alt="PSM1 - Professional Scrum Master 1" />
+  <img src="https://github.com/user-attachments/assets/240a749f-2e90-4a49-a142-8de610c31029" height="100" hspace="5" alt="Umbraco Certified Master" /> 
+  <img src="https://github.com/user-attachments/assets/4d387779-032e-4ad3-b442-9137529aa77e" height="100" hspace="5" alt="PSM1 - Professional Scrum Master 1" />
 </p>
 
 ## 🏆 Awards
 <p>
-  <img src="https://github.com/user-attachments/assets/4362b504-ae6c-4707-9e73-530681e545ce" height="100" hspace="10" alt="Umbraco MVP 2025" />
-  <img src="https://github.com/user-attachments/assets/b3cdcdfc-7230-4e35-a7f4-a9a05dab1c31" height="100" hspace="10" alt="Umbraco MVP 2024" />
-  <img src="https://github.com/user-attachments/assets/b3be2020-bf7c-4c0b-abf2-c9f909ddc432" height="60" hspace="10" alt="Umbraco MVP 2023" />
-  <img src="https://github.com/user-attachments/assets/45b0fa72-73ce-4cdf-8a99-9094d3d9c3d7" height="60" hspace="10" alt="Umbraco MVP 2022" />
-  <img src="https://github.com/user-attachments/assets/e4218a21-0bcc-475e-9f9c-d99cbbdde3d2" height="60" hspace="10" alt="Umbraco MVP 2021" />
+  <img height="100" alt="umbraco-mvp-2021" src="https://github.com/user-attachments/assets/435d81d9-f821-4dcc-8de9-a5f213ee8a72" />
+  <img height="100" alt="umbraco-mvp-2022" src="https://github.com/user-attachments/assets/ff5d6c8b-27d1-41e8-afe8-543237a5d108" />
+  <img height="100" alt="umbraco-mvp-2023" src="https://github.com/user-attachments/assets/8a42ddb8-2269-440b-acb2-f1e6e03e99bf" />
+  <img height="100" alt="umbraco-mvp-2024" src="https://github.com/user-attachments/assets/54121d0d-2ef4-44ae-9442-4dd9bb8d2315" />
+  <img height="100" alt="umbraco-mvp-2025" src="https://github.com/user-attachments/assets/4e75bc7e-e210-4326-ac81-3b10a26937b3" />
+  <img height="100" alt="umbraco-mvp-2026" src="https://github.com/user-attachments/assets/a767381e-161e-4ace-9355-f913779576af" />
 </p>
 
 ## 🛡️ Other Badges
